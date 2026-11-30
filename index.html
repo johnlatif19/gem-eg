@@ -1,0 +1,225 @@
+
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#090909" />
+  <meta name="description" content="PHARAOH — An immersive journey through ancient Egypt." />
+  <title>PHARAOH — The Eternal Legacy</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500;600;700;800&family=Inter:wght@300;400;500;600;700&family=Cairo:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+  <div class="cursor-glow"></div>
+
+  <!-- CINEMATIC INTRO -->
+  <div class="intro" id="intro">
+    <div class="intro-stars"></div>
+    <div class="intro-content">
+      <span class="eyebrow" data-i18n="introEyebrow">A JOURNEY THROUGH TIME</span>
+      <h1>PHARAOH</h1>
+      <div class="intro-line"></div>
+      <p data-i18n="introSubtitle">THE ETERNAL LEGACY</p>
+      <button class="enter-btn" id="enterBtn">
+        <span data-i18n="enter">ENTER THE MUSEUM</span>
+        <span>↗</span>
+      </button>
+      <span class="intro-note" data-i18n="introNote">AN IMMERSIVE EXPERIENCE</span>
+    </div>
+    <div class="intro-bottom">EST. 2026 · ANCIENT EGYPT</div>
+  </div>
+
+  <!-- MAIN SITE -->
+  <main id="mainSite" class="main-site">
+
+    <header class="navbar">
+      <a href="#home" class="brand">PHARAOH<span>.</span></a>
+
+      <nav class="nav-links" id="navLinks">
+        <a href="#home" data-i18n="navHome">Home</a>
+        <a href="#history" data-i18n="navHistory">History</a>
+        <a href="#collection" data-i18n="navCollection">Collection</a>
+        <a href="#pharaohs" data-i18n="navPharaohs">Pharaohs</a>
+        <a href="#architecture" data-i18n="navArchitecture">Architecture</a>
+      </nav>
+
+      <div class="nav-actions">
+        <button class="language-btn" id="languageBtn">عربي</button>
+        <button class="menu-btn" id="menuBtn" aria-label="Toggle menu">☰</button>
+      </div>
+    </header>
+
+    <!-- HERO -->
+    <section class="hero" id="home">
+      <div class="hero-image"></div>
+      <div class="hero-overlay"></div>
+
+      <div class="hero-content">
+        <span class="eyebrow" data-i18n="heroEyebrow">THE LAND OF IMMORTALITY</span>
+        <h1 data-i18n="heroTitle">WHERE<br><span>ETERNITY</span><br>BEGINS</h1>
+        <p data-i18n="heroText">
+          Discover the civilization that shaped history.
+          Explore the wonders of ancient Egypt.
+        </p>
+        <div class="hero-actions">
+          <a href="#collection" class="gold-btn" data-i18n="explore">EXPLORE COLLECTION</a>
+          <a href="#history" class="text-link" data-i18n="discover">DISCOVER HISTORY ↗</a>
+        </div>
+      </div>
+
+      <div class="hero-caption">
+        <span>29°58'45.0"N</span>
+        <span>ANCIENT EGYPT</span>
+      </div>
+      <div class="hero-scroll" data-i18n="scroll">SCROLL TO EXPLORE ↓</div>
+    </section>
+
+    <!-- INTRODUCTION -->
+    <section class="about-section section-padding">
+      <div class="section-number">01 / THE STORY</div>
+      <div class="about-grid">
+        <div>
+          <span class="eyebrow" data-i18n="aboutEyebrow">A CIVILIZATION BEYOND TIME</span>
+          <h2 data-i18n="aboutTitle">A LEGACY<br>CARVED IN <span>GOLD.</span></h2>
+        </div>
+        <div class="about-copy">
+          <p data-i18n="aboutText">
+            For thousands of years, ancient Egypt stood as one of
+            humanity's greatest civilizations. Its monuments,
+            knowledge and art continue to inspire the world.
+          </p>
+          <a href="#history" class="underlined-link" data-i18n="readStory">EXPLORE ITS STORY ↗</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- HISTORY -->
+    <section class="history-section section-padding" id="history">
+      <div class="section-heading">
+        <div class="section-number">02 / TIMELINE</div>
+        <span class="eyebrow" data-i18n="historyEyebrow">THE PASSAGE OF TIME</span>
+        <h2 data-i18n="historyTitle">AGES OF <span>ETERNITY</span></h2>
+        <p data-i18n="historyText">Explore the remarkable chapters of ancient Egyptian history.</p>
+      </div>
+
+      <div class="timeline" id="timeline"></div>
+    </section>
+
+    <!-- COLLECTION -->
+    <section class="collection-section section-padding" id="collection">
+      <div class="section-heading">
+        <div class="section-number">03 / COLLECTION</div>
+        <span class="eyebrow" data-i18n="collectionEyebrow">TREASURES OF THE PAST</span>
+        <h2 data-i18n="collectionTitle">THE <span>COLLECTION</span></h2>
+        <p data-i18n="collectionText">Objects that tell stories thousands of years old.</p>
+      </div>
+
+      <div class="filter-bar">
+        <button class="filter-btn active" data-filter="all" data-i18n="filterAll">ALL</button>
+        <button class="filter-btn" data-filter="art" data-i18n="filterArt">ART</button>
+        <button class="filter-btn" data-filter="royal" data-i18n="filterRoyal">ROYAL</button>
+        <button class="filter-btn" data-filter="daily" data-i18n="filterDaily">DAILY LIFE</button>
+      </div>
+
+      <div class="artifacts-grid" id="artifactsGrid"></div>
+    </section>
+
+    <!-- PHARAOHS -->
+    <section class="pharaoh-section section-padding" id="pharaohs">
+      <div class="section-heading">
+        <div class="section-number">04 / RULERS</div>
+        <span class="eyebrow" data-i18n="pharaohEyebrow">THE ONES WHO RULED</span>
+        <h2 data-i18n="pharaohTitle">LEGENDS OF <span>EGYPT</span></h2>
+      </div>
+
+      <div class="pharaoh-grid" id="pharaohGrid"></div>
+    </section>
+
+    <!-- ARCHITECTURE -->
+    <section class="architecture-section" id="architecture">
+      <div class="architecture-image"></div>
+      <div class="architecture-content">
+        <span class="eyebrow" data-i18n="architectureEyebrow">MONUMENTS OF HUMAN GENIUS</span>
+        <h2 data-i18n="architectureTitle">BUILT TO<br><span>LAST FOREVER.</span></h2>
+        <p data-i18n="architectureText">
+          From monumental pyramids to magnificent temples,
+          ancient Egyptian architecture continues to amaze.
+        </p>
+        <a href="#virtual" class="gold-btn" data-i18n="architectureButton">EXPLORE THE EXPERIENCE</a>
+      </div>
+    </section>
+
+    <!-- 3D EXPERIENCE -->
+    <section class="experience-section section-padding" id="virtual">
+      <div class="section-heading">
+        <div class="section-number">05 / INTERACTIVE EXPERIENCE</div>
+        <span class="eyebrow" data-i18n="experienceEyebrow">BEYOND THE SCREEN</span>
+        <h2 data-i18n="experienceTitle">A WORLD IN <span>3D</span></h2>
+        <p data-i18n="experienceText">Explore a digital sculpture inspired by ancient Egyptian art.</p>
+      </div>
+
+      <div class="scene-container">
+        <div id="threeScene"></div>
+        <div class="scene-label">
+          <span data-i18n="sceneLabel">THE GOLDEN OBELISK</span>
+          <small data-i18n="sceneHint">DRAG TO ROTATE</small>
+        </div>
+        <div class="scene-loading" id="sceneLoading">PREPARING EXPERIENCE...</div>
+      </div>
+    </section>
+
+    <!-- QUOTE -->
+    <section class="quote-section">
+      <span class="quote-mark">“</span>
+      <blockquote data-i18n="quote">
+        The past is never dead. It is always present in the world we build.
+      </blockquote>
+      <span class="quote-author">PHARAOH — THE ETERNAL LEGACY</span>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+      <div class="footer-main">
+        <div>
+          <a href="#home" class="brand footer-brand">PHARAOH<span>.</span></a>
+          <p data-i18n="footerText">An immersive journey through ancient Egypt.</p>
+        </div>
+        <div class="footer-links">
+          <a href="#history" data-i18n="navHistory">History</a>
+          <a href="#collection" data-i18n="navCollection">Collection</a>
+          <a href="#pharaohs" data-i18n="navPharaohs">Pharaohs</a>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© 2026 PHARAOH. <span data-i18n="rights">ALL RIGHTS RESERVED.</span></span>
+        <span data-i18n="footerDisclaimer">An independent digital museum concept.</span>
+      </div>
+    </footer>
+  </main>
+
+  <!-- ARTIFACT MODAL -->
+  <div class="modal" id="artifactModal" aria-hidden="true">
+    <div class="modal-backdrop" id="modalBackdrop"></div>
+    <div class="modal-content">
+      <button class="modal-close" id="modalClose" aria-label="Close">×</button>
+      <img id="modalImage" src="" alt="">
+      <div class="modal-info">
+        <span class="eyebrow" id="modalCategory"></span>
+        <h2 id="modalTitle"></h2>
+        <p id="modalDescription"></p>
+        <span class="modal-period" id="modalPeriod"></span>
+      </div>
+    </div>
+  </div>
+
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js"></script>
+<script type="module" src="main.js"></script>
+</body>
+</html>
